@@ -1,0 +1,2 @@
+# Architectural-Reflection-The-Vercel-AI-SDK-as-the-AI-Boundary
+Architectural Reflection — The Vercel AI SDK as the AI Boundary Word count: 249 words  In MedBridge AI, the Vercel AI SDK is the boundary between the browser and the model, not just a client library. A user types a symptom or care question in React, and useChat manages that message list, input state, loading state, and incremental rendering.
